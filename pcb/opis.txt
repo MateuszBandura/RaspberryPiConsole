@@ -1,0 +1,10 @@
+Płytka PCB kontrolera została zaprojektowana w programie KiCad i opiera się na mikrokontrolerze Raspberry Pi Pico (RP2040). Jest to płytka dwuwarstwowa o wymiarach 100 × 70 mm, wyposażona w 12 przycisków:
+- 4 przyciski kierunkowe (D-Pad),
+- 4 przyciski akcji (ABXY),
+- 2 bumpery (L i R), zamontowane od spodu,
+- przyciski Start i Options.
+Każdy przycisk jest podłączony do osobnego pinu GPIO oraz wspólnej masy (GND). Wewnętrzne rezystory podciągające (Pull-Up) utrzymują stan wysoki na wejściach, natomiast naciśnięcie przycisku powoduje zmianę stanu na niski.
+
+Raspberry Pi Pico będzie odpowiadać za odczytywanie stanów przycisków i przesyłanie ich przez USB do głównej jednostki konsoli w standardzie USB HID. Ten sam przewód będzie służył do zasilania kontrolera.
+
+Płytka posiada również wylewkę masy oraz otwory montażowe umożliwiające przymocowanie jej do obudowy.
